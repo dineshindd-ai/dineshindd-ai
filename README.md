@@ -6,7 +6,7 @@ This GitHub profile documents a faceless YouTube channel and the Grok Bot workfl
 
 **Channel:** [youtube.com/@ExplainOrb](https://www.youtube.com/@ExplainOrb)
 
-**Public Short:** [The proof nobody can read](https://www.youtube.com/watch?v=paClSzVLHPM)
+**Featured video:** [Is the Riemann Hypothesis Solved? The AI-Assisted Proof Too Big to Read](https://www.youtube.com/watch?v=Tn5e1e2IN_k)
 
 ---
 
@@ -14,9 +14,9 @@ This GitHub profile documents a faceless YouTube channel and the Grok Bot workfl
 
 ExplainOrb is a 2D-animated channel that explains artificial intelligence and technology in plain English. Every video is an original explainer — not a news recap, not a remix of someone else’s work.
 
-The first public Short looks at a widely shared claim that AI had proved the Riemann Hypothesis, and separates what was machine-checked from what the math community has not yet accepted.
+The featured video looks at a widely shared claim that AI had proved the Riemann Hypothesis, and separates what was machine-checked from what the math community has not yet accepted.
 
-Further sourced Shorts and a longer explainer on the same topic are in production.
+The channel also covers why AI makes mistakes, how to check its answers, and how to use everyday AI tools.
 
 ---
 
@@ -30,9 +30,9 @@ Typical split of work:
 - **Writing** — original scripts and titles, written for this channel
 - **Production** — original stylized 2D animation, voice-over, and brand design
 - **Products** — original digital kits packaged alongside the channel (storefront not listed here until it is live)
-- **Review** — the creator approves every public asset before it is posted
+- **Review** — the creator sets the rules, and each video is checked against them before it is posted
 
-Nothing is published automatically. Replies and posts on public platforms are also approved first, and are not auto-posted.
+Videos are scheduled only after they pass those checks. The voice-over is AI text-to-speech, and this is disclosed on the videos.
 
 ---
 
@@ -49,6 +49,6 @@ Nothing is published automatically. Replies and posts on public platforms are al
 ## Links
 
 - YouTube: https://www.youtube.com/@ExplainOrb
-- Public Short: https://www.youtube.com/watch?v=paClSzVLHPM
+- Featured video: https://www.youtube.com/watch?v=Tn5e1e2IN_k
 
 More public work will be linked here as it goes live.
